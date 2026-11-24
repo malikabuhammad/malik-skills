@@ -17,6 +17,7 @@ Or per project: copy into <repo>/.claude/skills/
 - maintain-verification-skill: same house rules, corrections left uncommitted.
 - maintain-verification-skill-pr: new, the upstream version that ships one PR.
   Runs only when invoked as /maintain-verification-skill-pr.
+- fable-advisor: new, consults Fable as a second-opinion advisor (or the native advisor tool when present).
 
 ## Known loose ends
 
